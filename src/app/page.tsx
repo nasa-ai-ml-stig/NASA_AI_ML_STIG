@@ -1371,19 +1371,14 @@ const fall2026: SeasonSession[] = [
   { date: "Nov 23", topic: "No meeting", noMeeting: true },
   { date: "Nov 30", topic: "Discovery, Dysfunction, and Dystopia", speaker: "Paul Ginsparg", affiliation: "Cornell University" },
   { date: "Dec 7", topic: "Cowboy Science with AI — Move fast, break things", speaker: "Nesar Ramachandra", affiliation: "Argonne National Laboratory" },
-  { date: "Dec 14", topic: "AI Doomsday", speaker: "Scott Aaronson", affiliation: "University of Texas at Austin" },
+  { date: "Dec 14", topic: "AI breakthroughs in math", speaker: "Scott Aaronson", affiliation: "University of Texas at Austin" },
   { date: "Dec 21", topic: "No meeting", noMeeting: true },
   { date: "Dec 28", topic: "No meeting", noMeeting: true },
 ];
 
 const spring2027: SeasonSession[] = [
   { date: "Jan 4", topic: "No meeting", noMeeting: true },
-  {
-    date: "Jan 11",
-    topic: "Town hall & interactive session",
-    speaker: "Ben Wandelt & Dragan Huterer",
-    affiliation: "Johns Hopkins University & University of Michigan",
-  },
+  { date: "Jan 11", topic: "Topic to be announced" },
   { date: "Jan 18", topic: "No meeting", noMeeting: true },
   {
     date: "Jan 25",
@@ -1396,6 +1391,19 @@ const spring2027: SeasonSession[] = [
     topic: "Resilient AI at the Space Edge / Radiation-Tolerant Machine Learning",
     speaker: "Javier Duarte",
     affiliation: "University of California, San Diego",
+  },
+  {
+    date: "Feb 8",
+    topic: "Town hall & interactive session",
+    speaker: "Ben Wandelt & Dragan Huterer",
+    affiliation: "Johns Hopkins University & University of Michigan",
+  },
+  { date: "Feb 15", topic: "No meeting", noMeeting: true },
+  {
+    date: "Feb 22",
+    topic: "Algorithm–hardware co-design",
+    speaker: "Anselmo Pontes",
+    affiliation: "Autogenetics",
   },
 ];
 
