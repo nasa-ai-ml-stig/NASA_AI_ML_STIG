@@ -1377,9 +1377,6 @@ const fall2026: SeasonSession[] = [
 ];
 
 const spring2027: SeasonSession[] = [
-  { date: "Jan 4", topic: "No meeting", noMeeting: true },
-  { date: "Jan 11", topic: "Topic to be announced" },
-  { date: "Jan 18", topic: "No meeting", noMeeting: true },
   {
     date: "Jan 25",
     topic: "Edge AI and fast ML for scientific detectors",
