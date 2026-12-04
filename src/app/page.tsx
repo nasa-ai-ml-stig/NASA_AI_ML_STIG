@@ -1002,19 +1002,7 @@ const lectures: Lecture[] = [
         href: `${BASE_PATH}/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_Notes_STIG.pdf`,
       },
       {
-        label: "View/Download Single-Agent Notebook on GitHub",
-        href: `${GITHUB_BASE}/Resources/Lecture34_Boris_Bolliet/Research_Harness_Notebooks_STIG/class01/lecture01_single_agent.ipynb`,
-      },
-      {
-        label: "View/Download CMBAgent Notebook on GitHub",
-        href: `${GITHUB_BASE}/Resources/Lecture34_Boris_Bolliet/Research_Harness_Notebooks_STIG/class01/lecture01_cmbagent_lg.ipynb`,
-      },
-      {
-        label: "View/Download OpenCode Notebook on GitHub",
-        href: `${GITHUB_BASE}/Resources/Lecture34_Boris_Bolliet/Research_Harness_Notebooks_STIG/class01/lecture01_opencode.ipynb`,
-      },
-      {
-        label: "Browse All Materials on GitHub",
+        label: "Browse Notebooks and Code on GitHub",
         href: `${GITHUB_TREE}/Resources/Lecture34_Boris_Bolliet`,
       },
     ],
@@ -1372,19 +1360,7 @@ const fall2026: SeasonSession[] = [
         href: `${BASE_PATH}/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_Notes_STIG.pdf`,
       },
       {
-        label: "View/Download Single-Agent Notebook on GitHub",
-        href: `${GITHUB_BASE}/Resources/Lecture34_Boris_Bolliet/Research_Harness_Notebooks_STIG/class01/lecture01_single_agent.ipynb`,
-      },
-      {
-        label: "View/Download CMBAgent Notebook on GitHub",
-        href: `${GITHUB_BASE}/Resources/Lecture34_Boris_Bolliet/Research_Harness_Notebooks_STIG/class01/lecture01_cmbagent_lg.ipynb`,
-      },
-      {
-        label: "View/Download OpenCode Notebook on GitHub",
-        href: `${GITHUB_BASE}/Resources/Lecture34_Boris_Bolliet/Research_Harness_Notebooks_STIG/class01/lecture01_opencode.ipynb`,
-      },
-      {
-        label: "Browse All Materials on GitHub",
+        label: "Browse Notebooks and Code on GitHub",
         href: `${GITHUB_TREE}/Resources/Lecture34_Boris_Bolliet`,
       },
       {
