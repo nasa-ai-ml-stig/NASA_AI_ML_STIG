@@ -995,15 +995,15 @@ const lectures: Lecture[] = [
     links: [
       {
         label: "View Slides (PDF)",
-        href: `${BASE_PATH}/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_Slides_STIG.pdf`,
+        href: `${BASE_PATH}/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_STIG.pdf`,
       },
       {
         label: "View Notes (PDF)",
         href: `${BASE_PATH}/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_Notes_STIG.pdf`,
       },
       {
-        label: "Browse Notebooks and Code on GitHub",
-        href: `${GITHUB_TREE}/Resources/Lecture34_Boris_Bolliet`,
+        label: "Browse Tutorial Code on GitHub",
+        href: `${GITHUB_TREE}/Resources/Lecture34_Boris_Bolliet/Research_Harness_Tutorial_STIG`,
       },
     ],
     attribution: {
@@ -1029,6 +1029,7 @@ const lectures: Lecture[] = [
       "The pipeline of researchers: PhD training, fading skills, and who will supervise the AI",
       "Research humans cannot follow, the end of the article as the unit of publication, and the future of arXiv",
     ],
+    youtube: "z0UTxp0AC_o",
     links: [
       {
         label: "View Slides (PDF)",
@@ -1353,15 +1354,15 @@ const fall2026: SeasonSession[] = [
       },
       {
         label: "View Slides (PDF)",
-        href: `${BASE_PATH}/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_Slides_STIG.pdf`,
+        href: `${BASE_PATH}/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_STIG.pdf`,
       },
       {
         label: "View Notes (PDF)",
         href: `${BASE_PATH}/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_Notes_STIG.pdf`,
       },
       {
-        label: "Browse Notebooks and Code on GitHub",
-        href: `${GITHUB_TREE}/Resources/Lecture34_Boris_Bolliet`,
+        label: "Browse Tutorial Code on GitHub",
+        href: `${GITHUB_TREE}/Resources/Lecture34_Boris_Bolliet/Research_Harness_Tutorial_STIG`,
       },
       {
         label: "View Original Course Page",
@@ -1376,6 +1377,10 @@ const fall2026: SeasonSession[] = [
     speaker: "Paul Ginsparg",
     affiliation: "Cornell University",
     links: [
+      {
+        label: "Watch Recording",
+        href: "https://youtu.be/z0UTxp0AC_o",
+      },
       {
         label: "View Slides (PDF)",
         href: `${BASE_PATH}/Resources/Lecture35_Paul_Ginsparg/Discovery_Dysfunction_and_Dystopia_STIG.pdf`,

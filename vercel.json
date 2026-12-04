@@ -11,6 +11,11 @@
       "permanent": true
     },
     {
+      "source": "/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_Slides_STIG.pdf",
+      "destination": "/Resources/Lecture34_Boris_Bolliet/Multi-Agent_Systems_and_Orchestration_STIG.pdf",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.ai4astro.org" }],
       "destination": "https://ai4astro.org/:path*",

@@ -19,7 +19,7 @@ Established under the Cosmic Origins Program Analysis Group (COPAG), the STIG br
 ## Program Details
 
 - **2025–2026 series:** 25 sessions (November 2025 – June 2026)
-- **2026–2027 series:** Begins September 14, 2026; topics and speakers are being finalized
+- **2026–2027 series:** Began September 14, 2026; agentic AI in fall 2026, with the winter–spring 2027 sessions starting January 25, 2027
 - **Format:** Weekly 1-hour lectures plus focused module talks, maintained as one continuous lecture library
 - **Time:** Mondays at 4:00 PM ET
 - **Delivery:** Remote only
