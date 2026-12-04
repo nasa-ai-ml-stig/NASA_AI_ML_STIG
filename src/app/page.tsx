@@ -1024,6 +1024,30 @@ const lectures: Lecture[] = [
       href: "https://teaching.borisbolliet.io/mas-2026/lectures/class01/",
     },
   },
+  {
+    number: 35,
+    title: "Discovery, Dysfunction, and Dystopia",
+    speaker: "Paul Ginsparg",
+    affiliation: "Cornell University",
+    description:
+      "Is AI bringing a golden age of discovery or a crisis of trust in the research literature? By early 2026, language models had moved past the era of \"AI slop\" to real research progress: settling open problems in mathematics and doing calculations that leading theoretical physicists now credit in their papers. But the same ease of producing plausible papers at scale threatens to overwhelm quality control, and poses an existential threat to arXiv and to journals in every field. Drawing on data from arXiv, which the speaker founded, the talk traces the recent surge of AI-generated submissions, recounts an experiment in which Claude Code, given a single sentence, designed and ran a study of how far 13 language models will help users, from curious amateurs to deliberate fraudsters, write papers for arXiv, and looks ahead: more papers than humans can referee, a shrinking pipeline of PhD students, skills that fade with disuse, and a future in which the article is no longer the unit of publication. The slides include a few at the end that there was not time to present.",
+    topics: [
+      "From \"AI slop\" to real progress: recent AI results in mathematics and physics",
+      "Why AI labs expect rapid progress toward general intelligence, and the risks and benefits they foresee",
+      "arXiv submissions from 1991 to 2026, and a surge of AI-generated papers that breaks the moderation model",
+      "Claude Code builds and runs, from one sentence, a study of how readily 13 language models help write papers for arXiv",
+      "The publication boom: AI use across fields, countries, institutions, and career stages",
+      "More papers than humans can referee: AI referees, and amateurs producing real results with AI",
+      "The pipeline of researchers: PhD training, fading skills, and who will supervise the AI",
+      "Research humans cannot follow, the end of the article as the unit of publication, and the future of arXiv",
+    ],
+    links: [
+      {
+        label: "View Slides (PDF)",
+        href: `${BASE_PATH}/Resources/Lecture35_Paul_Ginsparg/Discovery_Dysfunction_and_Dystopia_STIG.pdf`,
+      },
+    ],
+  },
 ];
 
 interface ScheduleRow {
@@ -1083,6 +1107,7 @@ const schedule: ScheduleEntry[] = [
   { week: 32, date: "Nov 2", topic: "Skills and benchmarks", speaker: "Tousif Islam, U. of Texas at Austin" },
   { week: 33, date: "Nov 9", topic: "Tool use, Model Context Protocol (MCP)", speaker: "Dan Gause & Adele Plunkett, National Radio Astronomy Observatory" },
   { week: 34, date: "Nov 16", topic: "Multi-agent systems and orchestration", speaker: "Boris Bolliet, U. of Cambridge" },
+  { week: 35, date: "Nov 30", topic: "Discovery, Dysfunction, and Dystopia", speaker: "Paul Ginsparg, Cornell" },
 ];
 
 interface LeadershipPerson {
@@ -1369,7 +1394,18 @@ const fall2026: SeasonSession[] = [
     ],
   },
   { date: "Nov 23", topic: "No meeting", noMeeting: true },
-  { date: "Nov 30", topic: "Discovery, Dysfunction, and Dystopia", speaker: "Paul Ginsparg", affiliation: "Cornell University" },
+  {
+    date: "Nov 30",
+    topic: "Discovery, Dysfunction, and Dystopia",
+    speaker: "Paul Ginsparg",
+    affiliation: "Cornell University",
+    links: [
+      {
+        label: "View Slides (PDF)",
+        href: `${BASE_PATH}/Resources/Lecture35_Paul_Ginsparg/Discovery_Dysfunction_and_Dystopia_STIG.pdf`,
+      },
+    ],
+  },
   { date: "Dec 7", topic: "Cowboy Science with AI — Move fast, break things", speaker: "Nesar Ramachandra", affiliation: "Argonne National Laboratory" },
   { date: "Dec 14", topic: "AI breakthroughs in math", speaker: "Scott Aaronson", affiliation: "University of Texas at Austin" },
   { date: "Dec 21", topic: "No meeting", noMeeting: true },
