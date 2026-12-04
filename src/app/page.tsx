@@ -1406,7 +1406,7 @@ const fall2026: SeasonSession[] = [
       },
     ],
   },
-  { date: "Dec 7", topic: "Cowboy Science with AI — Move fast, break things", speaker: "Nesar Ramachandra", affiliation: "Argonne National Laboratory" },
+  { date: "Dec 7", topic: "Taming the Wild West of AI-Driven Physics", speaker: "Nesar Ramachandra", affiliation: "Argonne National Laboratory" },
   { date: "Dec 14", topic: "AI breakthroughs in math", speaker: "Scott Aaronson", affiliation: "University of Texas at Austin" },
   { date: "Dec 21", topic: "No meeting", noMeeting: true },
   { date: "Dec 28", topic: "No meeting", noMeeting: true },
