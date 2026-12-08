@@ -1043,7 +1043,7 @@ const lectures: Lecture[] = [
     speaker: "Nesar Ramachandra",
     affiliation: "Argonne National Laboratory",
     description:
-      "How much of a result that AI agents produce can be traced, verified, and trusted? Starts with how foundation models differ from traditional machine learning and how they are adapted to science, from a language model for astrophysics to one trained on galaxy spectra, then follows agent systems for science from a first generation that runs on a laptop to a second that sends jobs to supercomputers. The wild west is 2026: AI-assisted proofs arrive faster than mathematicians can read them, agents work on open problems around the clock, and the speaker's own background agent writes papers faster than anyone can read them. Taming it means choosing how much freedom to give the agent, from a chat model writing every line of code from scratch, through recipes it loads on demand and established physics codes wrapped as tools, to rigid pipelines, and checking the results with A/B tests of physicists working with and without AI, benchmarks, and a record of every tool call. Closes with HEP-KE, an open ecosystem of Model Context Protocol (MCP) servers for physics data and codes, with an agent that runs analyses on Department of Energy supercomputers. The companion tutorial wraps a cosmology code as an MCP server and builds a small multi-agent client that uses it.",
+      "How much of a result that AI agents produce can be traced, verified, and trusted? Starts with how foundation models differ from traditional machine learning and how they are adapted to science, from a language model for astrophysics to one trained on galaxy spectra, then follows agent systems for science from a first generation that runs on a laptop to a second that sends jobs to supercomputers. The wild west is 2026: AI-assisted proofs arrive faster than mathematicians can read them, agents work on open problems around the clock, and the speaker's own background agent writes papers faster than anyone can read them. Taming it means choosing how much freedom to give the agent, from a chat model writing every line of code from scratch, through recipes it loads on demand and established physics codes wrapped as tools, to rigid pipelines, and checking the results with A/B tests of physicists working with and without AI, benchmarks, and a record of every tool call. Closes with HEP-KE, an open ecosystem of Model Context Protocol (MCP) servers for physics data and codes, with an agent that runs analyses on Department of Energy supercomputers; its servers, agent, and tutorials are public.",
     topics: [
       "How foundation models differ from traditional machine learning, and the stages of training a language model",
       "Adapting models to science: fine-tuning, continual pre-training, galaxy spectra, and a foundation model for cosmology",
@@ -1060,19 +1060,10 @@ const lectures: Lecture[] = [
         href: `${BASE_PATH}/Resources/Lecture36_Nesar_Ramachandra/Taming_Wild_West_AI_Physics_STIG.pdf`,
       },
       {
-        label: "View Tutorial Slides (HTML)",
-        href: `${BASE_PATH}/Resources/Lecture36_Nesar_Ramachandra/Building_Scientific_Agents_Tutorial_STIG/multiagent-client-demo/docs/index`,
-      },
-      {
-        label: "Browse Tutorial Code on GitHub",
-        href: `${GITHUB_TREE}/Resources/Lecture36_Nesar_Ramachandra/Building_Scientific_Agents_Tutorial_STIG`,
+        label: "Visit HEP-KE (open physics tool servers, agent, and tutorials)",
+        href: "https://hep-ke.github.io/",
       },
     ],
-    attribution: {
-      prefix: "Tutorial by Nesar Ramachandra, copied from the original repositories; more servers, an agent, and tutorials at",
-      text: "hep-ke.github.io",
-      href: "https://hep-ke.github.io/",
-    },
   },
 ];
 
@@ -1436,15 +1427,7 @@ const fall2026: SeasonSession[] = [
         href: `${BASE_PATH}/Resources/Lecture36_Nesar_Ramachandra/Taming_Wild_West_AI_Physics_STIG.pdf`,
       },
       {
-        label: "View Tutorial Slides (HTML)",
-        href: `${BASE_PATH}/Resources/Lecture36_Nesar_Ramachandra/Building_Scientific_Agents_Tutorial_STIG/multiagent-client-demo/docs/index`,
-      },
-      {
-        label: "Browse Tutorial Code on GitHub",
-        href: `${GITHUB_TREE}/Resources/Lecture36_Nesar_Ramachandra/Building_Scientific_Agents_Tutorial_STIG`,
-      },
-      {
-        label: "Visit HEP-KE (physics tool servers, agent, and tutorials)",
+        label: "Visit HEP-KE (open physics tool servers, agent, and tutorials)",
         href: "https://hep-ke.github.io/",
       },
     ],
