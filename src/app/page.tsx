@@ -1037,6 +1037,43 @@ const lectures: Lecture[] = [
       },
     ],
   },
+  {
+    number: 36,
+    title: "Taming the Wild West of AI-Driven Physics",
+    speaker: "Nesar Ramachandra",
+    affiliation: "Argonne National Laboratory",
+    description:
+      "How much of a result that AI agents produce can be traced, verified, and trusted? Starts with how foundation models differ from traditional machine learning and how they are adapted to science, from a language model for astrophysics to one trained on galaxy spectra, then follows agent systems for science from a first generation that runs on a laptop to a second that sends jobs to supercomputers. The wild west is 2026: AI-assisted proofs arrive faster than mathematicians can read them, agents work on open problems around the clock, and the speaker's own background agent writes papers faster than anyone can read them. Taming it means choosing how much freedom to give the agent, from a chat model writing every line of code from scratch, through recipes it loads on demand and established physics codes wrapped as tools, to rigid pipelines, and checking the results with A/B tests of physicists working with and without AI, benchmarks, and a record of every tool call. Closes with HEP-KE, an open ecosystem of Model Context Protocol (MCP) servers for physics data and codes, with an agent that runs analyses on Department of Energy supercomputers. The companion tutorial wraps a cosmology code as an MCP server and builds a small multi-agent client that uses it.",
+    topics: [
+      "How foundation models differ from traditional machine learning, and the stages of training a language model",
+      "Adapting models to science: fine-tuning, continual pre-training, galaxy spectra, and a foundation model for cosmology",
+      "Agent systems for science: a first generation on laptops, a second that sends jobs to supercomputers",
+      "The wild west: proof abundance in mathematics, agents attacking open problems, and more results than anyone can read",
+      "Five levels of control, from prompting a chat model to rigid pipelines, and three paths to agent-assisted discovery",
+      "Validation: A/B tests with and without AI, multi-turn benchmarks, ablation studies, and tracking hallucinations",
+      "Model Context Protocol (MCP) tools as plain Python functions, and skills loaded on demand",
+      "HEP-KE: open physics tool servers, supercomputer jobs, and a record of every agent session",
+    ],
+    links: [
+      {
+        label: "View Slides (PDF)",
+        href: `${BASE_PATH}/Resources/Lecture36_Nesar_Ramachandra/Taming_Wild_West_AI_Physics_STIG.pdf`,
+      },
+      {
+        label: "View Tutorial Slides (HTML)",
+        href: `${BASE_PATH}/Resources/Lecture36_Nesar_Ramachandra/Building_Scientific_Agents_Tutorial_STIG/multiagent-client-demo/docs/index`,
+      },
+      {
+        label: "Browse Tutorial Code on GitHub",
+        href: `${GITHUB_TREE}/Resources/Lecture36_Nesar_Ramachandra/Building_Scientific_Agents_Tutorial_STIG`,
+      },
+    ],
+    attribution: {
+      prefix: "Tutorial by Nesar Ramachandra, copied from the original repositories; more servers, an agent, and tutorials at",
+      text: "hep-ke.github.io",
+      href: "https://hep-ke.github.io/",
+    },
+  },
 ];
 
 interface ScheduleRow {
@@ -1097,6 +1134,7 @@ const schedule: ScheduleEntry[] = [
   { week: 33, date: "Nov 9", topic: "Tool use, Model Context Protocol (MCP)", speaker: "Dan Gause & Adele Plunkett, National Radio Astronomy Observatory" },
   { week: 34, date: "Nov 16", topic: "Multi-agent systems and orchestration", speaker: "Boris Bolliet, U. of Cambridge" },
   { week: 35, date: "Nov 30", topic: "Discovery, Dysfunction, and Dystopia", speaker: "Paul Ginsparg, Cornell" },
+  { week: 36, date: "Dec 7", topic: "Taming the Wild West of AI-Driven Physics", speaker: "Nesar Ramachandra, Argonne National Laboratory" },
 ];
 
 interface LeadershipPerson {
@@ -1387,8 +1425,31 @@ const fall2026: SeasonSession[] = [
       },
     ],
   },
-  { date: "Dec 7", topic: "Taming the Wild West of AI-Driven Physics", speaker: "Nesar Ramachandra", affiliation: "Argonne National Laboratory" },
-  { date: "Dec 14", topic: "AI breakthroughs in math", speaker: "Scott Aaronson", affiliation: "University of Texas at Austin" },
+  {
+    date: "Dec 7",
+    topic: "Taming the Wild West of AI-Driven Physics",
+    speaker: "Nesar Ramachandra",
+    affiliation: "Argonne National Laboratory",
+    links: [
+      {
+        label: "View Slides (PDF)",
+        href: `${BASE_PATH}/Resources/Lecture36_Nesar_Ramachandra/Taming_Wild_West_AI_Physics_STIG.pdf`,
+      },
+      {
+        label: "View Tutorial Slides (HTML)",
+        href: `${BASE_PATH}/Resources/Lecture36_Nesar_Ramachandra/Building_Scientific_Agents_Tutorial_STIG/multiagent-client-demo/docs/index`,
+      },
+      {
+        label: "Browse Tutorial Code on GitHub",
+        href: `${GITHUB_TREE}/Resources/Lecture36_Nesar_Ramachandra/Building_Scientific_Agents_Tutorial_STIG`,
+      },
+      {
+        label: "Visit HEP-KE (physics tool servers, agent, and tutorials)",
+        href: "https://hep-ke.github.io/",
+      },
+    ],
+  },
+  { date: "Dec 14", topic: "Are We Cooked?", speaker: "Scott Aaronson", affiliation: "University of Texas at Austin" },
   { date: "Dec 21", topic: "No meeting", noMeeting: true },
   { date: "Dec 28", topic: "No meeting", noMeeting: true },
 ];

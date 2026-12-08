@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-spectrum-server"
+version = "0.1.0"
+description = "MCP server for linear matter power spectra: CLASS P(k) for LCDM, massive-neutrino and wCDM cosmologies compared with the eBOSS DR14 Lyman-alpha forest data."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.27,<2",
+    "pydantic>=2,<3",
+    "numpy",
+    "scipy",
+    "matplotlib>=3.8",
+    "classy",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "anyio", "ruff"]
+# hpc = ["hep-genesis[iri]"]  # server-side dispatch: pip install -e <hep-genesis-agent>/backend[iri]
+
+[tool.mcp-server]
+name = "Spectra MCP Server"
+skill_prefix = "spectra"
+port = 8001
+hpc = true
+tags = ["analysis", "cosmology"]
+instructions_file = "mcp_server/INSTRUCTIONS.md"
+tool_modules = [
+    "tools.meta",
+    "tools.spectra_tools",
+    "mcp_server.dispatch",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_server*", "tools*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "network: needs internet (deselect with -m 'not network')",
+    "slow: takes more than ~30 s (deselect with -m 'not slow')",
+]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["notebooks"]  # tutorial notebook: compact teaching cells, not library code
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+ignore = ["E501", "B008"]

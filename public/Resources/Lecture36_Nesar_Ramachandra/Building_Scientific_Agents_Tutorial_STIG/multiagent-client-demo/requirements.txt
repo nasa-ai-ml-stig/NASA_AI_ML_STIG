@@ -1,0 +1,6 @@
+langgraph
+langchain-openai>=1.0
+langchain-mcp-adapters
+python-dotenv
+jupyter
+matplotlib

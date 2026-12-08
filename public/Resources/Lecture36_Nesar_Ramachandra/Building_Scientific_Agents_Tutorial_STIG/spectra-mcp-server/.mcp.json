@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spectra": {
+      "command": "./run_server.sh",
+      "args": ["--transport", "stdio"]
+    }
+  }
+}
