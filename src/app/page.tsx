@@ -1054,6 +1054,7 @@ const lectures: Lecture[] = [
       "Model Context Protocol (MCP) tools as plain Python functions, and skills loaded on demand",
       "HEP-KE: open physics tool servers, supercomputer jobs, and a record of every agent session",
     ],
+    youtube: "ft2DGNb7bkM",
     links: [
       {
         label: "View Slides (PDF)",
@@ -1062,6 +1063,29 @@ const lectures: Lecture[] = [
       {
         label: "Visit HEP-KE (open physics tool servers, agent, and tutorials)",
         href: "https://hep-ke.github.io/",
+      },
+    ],
+  },
+  {
+    number: 37,
+    title: "Are We Cooked?",
+    speaker: "Scott Aaronson",
+    affiliation: "University of Texas at Austin",
+    description:
+      "What happens when AI can discover new quantum algorithms and also find classical algorithms that challenge their advantage? Scott Aaronson explores AI-assisted breakthroughs in mathematics and quantum computing, asks where quantum computers might retain an advantage, and considers what accelerating AI capabilities mean for the future of theoretical research.",
+    topics: [
+      "AI-assisted mathematical discovery and the Erdős unit distance conjecture",
+      "The unitary synthesis problem and its implications for black hole physics",
+      "The Aaronson–Ambainis conjecture and why large quantum speedups require structure",
+      "Quantum advantage and the implications for cryptography",
+      "How AI and quantum computing can complement each other",
+      "The future of theoretical research and the responsibilities of AI labs and policymakers",
+    ],
+    youtube: "yXOBsXVII3I",
+    links: [
+      {
+        label: "View Slides (PDF)",
+        href: `${BASE_PATH}/Resources/Lecture37_Scott_Aaronson/Are_We_Cooked_STIG.pdf`,
       },
     ],
   },
@@ -1126,6 +1150,7 @@ const schedule: ScheduleEntry[] = [
   { week: 34, date: "Nov 16", topic: "Multi-agent systems and orchestration", speaker: "Boris Bolliet, U. of Cambridge" },
   { week: 35, date: "Nov 30", topic: "Discovery, Dysfunction, and Dystopia", speaker: "Paul Ginsparg, Cornell" },
   { week: 36, date: "Dec 7", topic: "Taming the Wild West of AI-Driven Physics", speaker: "Nesar Ramachandra, Argonne National Laboratory" },
+  { week: 37, date: "Dec 14", topic: "Are We Cooked?", speaker: "Scott Aaronson, University of Texas at Austin" },
 ];
 
 interface LeadershipPerson {
@@ -1423,6 +1448,10 @@ const fall2026: SeasonSession[] = [
     affiliation: "Argonne National Laboratory",
     links: [
       {
+        label: "Watch Recording",
+        href: "https://youtu.be/ft2DGNb7bkM",
+      },
+      {
         label: "View Slides (PDF)",
         href: `${BASE_PATH}/Resources/Lecture36_Nesar_Ramachandra/Taming_Wild_West_AI_Physics_STIG.pdf`,
       },
@@ -1432,7 +1461,22 @@ const fall2026: SeasonSession[] = [
       },
     ],
   },
-  { date: "Dec 14", topic: "Are We Cooked?", speaker: "Scott Aaronson", affiliation: "University of Texas at Austin" },
+  {
+    date: "Dec 14",
+    topic: "Are We Cooked?",
+    speaker: "Scott Aaronson",
+    affiliation: "University of Texas at Austin",
+    links: [
+      {
+        label: "Watch Recording",
+        href: "https://youtu.be/yXOBsXVII3I",
+      },
+      {
+        label: "View Slides (PDF)",
+        href: `${BASE_PATH}/Resources/Lecture37_Scott_Aaronson/Are_We_Cooked_STIG.pdf`,
+      },
+    ],
+  },
   { date: "Dec 21", topic: "No meeting", noMeeting: true },
   { date: "Dec 28", topic: "No meeting", noMeeting: true },
 ];
