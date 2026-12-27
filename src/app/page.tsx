@@ -14,9 +14,15 @@ const GITHUB_TREE =
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
+const DEEP_LEARNING_BOOK = "https://deeplearning4astro.com";
+const AGENTS_BOOK = "https://tingyuansen.github.io/STIG_Agents_Textbook_Site";
+
 interface Lecture {
   number: number;
+  /** Chapter of Deep Learning for Astrophysics. */
   chapter?: number;
+  /** Chapters of Agentic AI for Astrophysics. */
+  agentChapters?: number[];
   title: string;
   speaker: string;
   affiliation: string;
@@ -752,6 +758,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 26,
+    agentChapters: [1],
     title: "Foundations of LLM Agents",
     speaker: "Josh Speagle",
     affiliation: "University of Toronto",
@@ -778,6 +785,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 27,
+    agentChapters: [10],
     title: "Hands-on session I: agentic coding and research tools",
     speaker: "Christopher Stubbs",
     affiliation: "Harvard University",
@@ -800,6 +808,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 28,
+    agentChapters: [4],
     title: "Hands-on session II: agentic coding and research tools",
     speaker: "Serat Saad",
     affiliation: "The Ohio State University",
@@ -822,6 +831,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 29,
+    agentChapters: [2],
     title: "Transformers, Attention, and Pre-training",
     speaker: "Josh Nguyen",
     affiliation: "University of Pennsylvania",
@@ -850,6 +860,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 30,
+    agentChapters: [3],
     title: "Fine-tuning, Reinforcement Learning, and Self-Learning",
     speaker: "Moritz Münchmeyer",
     affiliation: "University of Wisconsin–Madison",
@@ -875,6 +886,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 31,
+    agentChapters: [7],
     title: "Citation Grounding, Retrieval-Augmented Generation (RAG), and Making LLMs Show Their Sources",
     speaker: "Kartheik Iyer",
     affiliation: "University of Hawaii at Manoa",
@@ -904,6 +916,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 32,
+    agentChapters: [8],
     title: "Skills and Benchmarks: Teaching an Agent Your Domain, and Measuring Whether It Learned",
     speaker: "Tousif Islam",
     affiliation: "University of Texas at Austin",
@@ -938,6 +951,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 33,
+    agentChapters: [5, 6],
     title: "Tool Use and Model Context Protocol (MCP)",
     speaker: "Dan Gause & Adele Plunkett",
     affiliation: "National Radio Astronomy Observatory",
@@ -976,6 +990,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 34,
+    agentChapters: [9],
     title: "Multi-Agent Systems and Orchestration: Building a Research Harness",
     speaker: "Boris Bolliet",
     affiliation: "University of Cambridge",
@@ -1014,6 +1029,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 35,
+    agentChapters: [13],
     title: "Discovery, Dysfunction, and Dystopia",
     speaker: "Paul Ginsparg",
     affiliation: "Cornell University",
@@ -1039,6 +1055,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 36,
+    agentChapters: [11],
     title: "Taming the Wild West of AI-Driven Physics",
     speaker: "Nesar Ramachandra",
     affiliation: "Argonne National Laboratory",
@@ -1068,6 +1085,7 @@ const lectures: Lecture[] = [
   },
   {
     number: 37,
+    agentChapters: [12],
     title: "Are We Cooked?",
     speaker: "Scott Aaronson",
     affiliation: "University of Texas at Austin",
@@ -1911,6 +1929,29 @@ function SeasonSection() {
 /*  Textbook feature                                                  */
 /* ------------------------------------------------------------------ */
 
+const TEXTBOOKS = [
+  {
+    eyebrow: "Open Textbook",
+    title: "Deep Learning for Astrophysics",
+    body: "The first lectures of the series, curated into a single, freely available textbook — running from computational foundations and deep-learning architectures through generative modeling and inference to large-language-model agents. The notebook chapters are runnable, with their original outputs preserved, and the exercises use real astronomical data.",
+    href: DEEP_LEARNING_BOOK,
+    address: "deeplearning4astro.com",
+    image: "textbook-reader.png",
+    alt: "The Deep Learning for Astrophysics web reader",
+    more: { label: "Browse the modules", href: "#curriculum" },
+  },
+  {
+    eyebrow: "Open Textbook · Fall 2026",
+    title: "Agentic AI for Astrophysics",
+    body: "The fall 2026 lectures on agentic AI, curated into a second open textbook — running from how a language model is trained, through the tools, retrieval, benchmarks and orchestration of a research harness, to working with agents and what abundant results mean for science. The notebook chapters keep their original outputs, and each chapter links to its lecture recording where one exists.",
+    href: AGENTS_BOOK,
+    address: "tingyuansen.github.io/STIG_Agents_Textbook_Site",
+    image: "agents-textbook-reader.png",
+    alt: "The Agentic AI for Astrophysics web reader",
+    more: { label: "See the fall schedule", href: "#schedule" },
+  },
+];
+
 function TextbookFeature() {
   return (
     <section id="textbook" className="py-24 relative overflow-hidden bg-deep">
@@ -1918,38 +1959,36 @@ function TextbookFeature() {
         <div className="absolute top-0 right-1/4 w-[28rem] h-[28rem] bg-green/15 rounded-full blur-3xl" />
         <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-green-light/10 rounded-full blur-3xl" />
       </div>
-      <div className="relative max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-        <div>
-          <span className="font-display text-xs font-bold uppercase tracking-[0.22em] text-green-light">Open Textbook</span>
-          <h2 className="font-display text-4xl md:text-5xl font-bold text-white mt-3 mb-5 tracking-tight">Deep Learning for Astrophysics</h2>
-          <p className="text-lg text-white/75 leading-relaxed mb-6">
-            The lecture series, curated into a single, freely available textbook —
-            running from computational foundations and deep-learning architectures
-            through generative modeling and inference to large-language-model agents.
-            The notebook chapters are runnable, with their original outputs preserved,
-            and the exercises use real astronomical data.
-          </p>
-          <div className="flex flex-wrap gap-4 mt-8">
-            <a href="https://deeplearning4astro.com" target="_blank" rel="noopener noreferrer" className="btn-primary">
-              Read the textbook
-              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
-            </a>
-            <a href="#curriculum" className="btn-on-dark">Browse the modules</a>
-          </div>
-        </div>
-
-        <div className="relative">
-          <div className="absolute -inset-4 bg-green/15 blur-3xl rounded-full" />
-          <a href="https://deeplearning4astro.com" target="_blank" rel="noopener noreferrer" className="relative block rounded-xl overflow-hidden border border-white/10 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9)] transition-transform hover:-translate-y-1">
-            <div className="flex items-center gap-1.5 px-4 py-3 bg-white/5 border-b border-white/10">
-              <span className="w-2.5 h-2.5 rounded-full bg-red-400/70" />
-              <span className="w-2.5 h-2.5 rounded-full bg-yellow-400/70" />
-              <span className="w-2.5 h-2.5 rounded-full bg-green-400/70" />
-              <span className="ml-3 text-[11px] text-white/40">deeplearning4astro.com</span>
+      <div className="relative max-w-6xl mx-auto px-6 space-y-20 lg:space-y-28">
+        {TEXTBOOKS.map((book, i) => (
+          <div key={book.title} className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div className={`min-w-0 ${i % 2 ? "lg:order-2" : ""}`}>
+              <span className="font-display text-xs font-bold uppercase tracking-[0.22em] text-green-light">{book.eyebrow}</span>
+              <h2 className="font-display text-4xl md:text-5xl font-bold text-white mt-3 mb-5 tracking-tight">{book.title}</h2>
+              <p className="text-lg text-white/75 leading-relaxed mb-6">{book.body}</p>
+              <div className="flex flex-wrap gap-4 mt-8">
+                <a href={book.href} target="_blank" rel="noopener noreferrer" className="btn-primary">
+                  Read the textbook
+                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+                </a>
+                <a href={book.more.href} className="btn-on-dark">{book.more.label}</a>
+              </div>
             </div>
-            <img src={`${BASE_PATH}/images/textbook-reader.png`} alt="The Deep Learning for Astrophysics web reader" className="w-full" />
-          </a>
-        </div>
+
+            <div className="relative min-w-0">
+              <div className="absolute -inset-4 bg-green/15 blur-3xl rounded-full" />
+              <a href={book.href} target="_blank" rel="noopener noreferrer" className="relative block rounded-xl overflow-hidden border border-white/10 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9)] transition-transform hover:-translate-y-1">
+                <div className="flex items-center gap-1.5 px-4 py-3 bg-white/5 border-b border-white/10">
+                  <span className="w-2.5 h-2.5 rounded-full bg-red-400/70" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-yellow-400/70" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-green-400/70" />
+                  <span className="ml-3 text-[11px] text-white/40 truncate">{book.address}</span>
+                </div>
+                <img src={`${BASE_PATH}/images/${book.image}`} alt={book.alt} className="w-full" />
+              </a>
+            </div>
+          </div>
+        ))}
       </div>
     </section>
   );
@@ -2049,6 +2088,13 @@ function TabbedShowcase() {
 
 function LectureCard({ row, lecture, playing, onPlay }: { row: ScheduleRow; lecture?: Lecture; playing: boolean; onPlay: () => void }) {
   const yt = lecture?.youtube;
+  const chapterLinks = [
+    ...(lecture?.chapter ? [{ label: "Read the textbook chapter", href: `${DEEP_LEARNING_BOOK}/reader.html?ch=${lecture.chapter}` }] : []),
+    ...(lecture?.agentChapters ?? []).map((ch, _, all) => ({
+      label: all.length > 1 ? `Read textbook chapter ${ch}` : "Read the textbook chapter",
+      href: `${AGENTS_BOOK}/reader.html?ch=${ch}`,
+    })),
+  ];
   return (
     <div className="overflow-hidden">
       {/* Top panel: video (left) + course description (right) */}
@@ -2085,13 +2131,13 @@ function LectureCard({ row, lecture, playing, onPlay }: { row: ScheduleRow; lect
           <h4 className="font-display text-2xl font-bold text-ink leading-snug mb-1.5">{row.topic}</h4>
           <div className="text-sm text-ink/55 mb-3">{lecture ? `${lecture.speaker} · ${lecture.affiliation}` : row.speaker}</div>
           {lecture && <p className="text-base text-ink/70 leading-relaxed">{lecture.description}</p>}
-          {lecture?.chapter && (
-            <a href={`https://deeplearning4astro.com/reader.html?ch=${lecture.chapter}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 font-display text-sm font-semibold text-teal hover:text-teal-dark transition-colors">
+          {chapterLinks.map((link) => (
+            <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 mt-4 mr-6 font-display text-sm font-semibold text-teal hover:text-teal-dark transition-colors">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.6} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
-              Read the textbook chapter
+              {link.label}
               <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
             </a>
-          )}
+          ))}
           {!lecture && <p className="text-sm text-ink/40 italic">Materials will be added when available.</p>}
         </div>
       </div>
@@ -2584,7 +2630,8 @@ function Footer() {
       { label: "Curriculum", href: "#curriculum" }, { label: "Team", href: "#leadership" },
     ] },
     { title: "Materials", links: [
-      { label: "Textbook", href: "https://deeplearning4astro.com" },
+      { label: "Textbook: Deep Learning", href: DEEP_LEARNING_BOOK },
+      { label: "Textbook: Agentic AI", href: AGENTS_BOOK },
       { label: "GitHub Repository", href: "https://github.com/nasa-ai-ml-stig/NASA_AI_ML_STIG" },
       { label: "Community White Paper", href: "https://arxiv.org/abs/2509.02661" },
       { label: "Cosmic Origins Program", href: "https://cor.gsfc.nasa.gov/" },
